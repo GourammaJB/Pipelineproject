@@ -3,7 +3,7 @@ pipeline{
     stages{
         stage('TEST'){
             steps{
-                echo 'Testing'
+                echo 'Testing done'
             }
         }
         stage('BUILD'){
